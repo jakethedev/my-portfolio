@@ -47,7 +47,7 @@
                 <ul class="navbar-nav mx-auto">
 
                     <li class="nav-item">
-                        <a class="nav-link nav-items" href="#">
+                        <a class="nav-link nav-items" href="#main_page">
                             HOME
                         </a>
                     </li>
@@ -76,6 +76,7 @@
                         </a>
                     </li>
 
+                    <li class="nav-item"><a class="nav-link nav-items" href="#PROJECT">FINAL PROJECT</a></li>
                 </ul>
             </div>
         </div>
@@ -140,7 +141,7 @@
 
         <div class="portfolio-card">
             <div class="card-image">
-                <img src="quiz1.png" alt="">
+                <img src="quiz1.png" alt="Quiz 1">
             </div>
 
             <div class="card-content">
@@ -148,7 +149,7 @@
 
                 <p>
                     <strong>SCORE: 17/20</strong><br>
-                    <strong>DATE:August 25,2026</strong><br>
+                    <strong>DATE: August 25, 2026</strong><br>
                 </p>
 
                 <!-- <a href="#" class="card-button">VIEW QUIZ</a> -->
@@ -165,7 +166,7 @@
 
                 <p>
                     <strong>SCORE: 20/20</strong><br>
-                    <strong>DATE: October 01,2026</strong><br>
+                    <strong>DATE: October 01, 2026</strong><br>
                 </p>
             </div>
         </div>
@@ -188,36 +189,6 @@
 
         <div class="portfolio-card">
             <div class="card-image">
-                <img src="quiz4.png" alt="Quiz 4">
-            </div>
-
-            <div class="card-content">
-                <h5>Quiz 4</h5>
-
-                <p>
-                    <strong>SCORE: 20/20</strong><br>
-                    <strong>DATE: November 13, 2026</strong><br>
-                </p>
-            </div>
-        </div>
-        
-        <div class="portfolio-card">
-            <div class="card-image">
-                <img src="quiz5.png" alt="Quiz 5">
-            </div>
-
-            <div class="card-content">
-                <h5>Quiz 5</h5>
-
-                <p>
-                    <strong>SCORE: 19/20</strong><br>
-                    <strong>DATE: November 13, 2026</strong><br>
-                </p>
-            </div>
-        </div>
-
-        <div class="portfolio-card">
-            <div class="card-image">
                 <img src="longQuiz.png" alt="Long Quiz">
             </div>
 
@@ -226,7 +197,7 @@
 
                 <p>
                     <strong>SCORE: 45/45</strong><br>
-                    <strong>DATE: October 01,2026</strong><br>
+                    <strong>DATE: October 01, 2026</strong><br>
                 </p>
             </div>
         </div>        
@@ -283,7 +254,7 @@
 
         <div class="portfolio-card">
             <div class="card-image">
-                <img src="midterm.jpg" alt="Exam 1">
+                <img src="midterm.jpg" alt="Midterm Exam">
             </div>
 
             <div class="card-content">
@@ -291,7 +262,7 @@
 
                 <p>
                     <strong>SCORE: 70/70</strong><br>
-                    <strong>DATE: October 06,2026</strong><br>
+                    <strong>DATE: October 06, 2026</strong><br>
                 </p>
 
 
@@ -318,10 +289,40 @@
 </section>
 
 
-    <!-- Bootstrap JavaScript -->
-    <script src="js/bootstrap.bundle.min.js"></script>
+    <section class="container-fluid quizPage">
+    <h2 id="PROJECT" class="headers">FINAL PROJECT</h2>
+    <div class="cards-container">
+        <div class="portfolio-card" data-pages="profEvalP1.jpg,profEvalP2.jpg">
+            <div class="card-image"><img src="profEvalP1.jpg" alt="DIT Faculty Evaluation, page 1"></div>
+            <div class="card-content">
+                <h5>DIT Faculty Evaluation</h5>
+                <p>Evaluation to our System with other DIT Faculty Members</p>
+                <p>
+                    <strong>SCORE: 96/100</strong><br>
+                    <strong>DATE: December 3, 2026</strong>
+                </p>
+            </div>
+        </div>
+        <div class="portfolio-card" data-pages="finalProjectGradeP1.jpg,finalProjectGradeP2.jpg">
+            <div class="card-image"><img src="finalProjectGradeP1.jpg" alt="Final Project Presentation, page 1"></div>
+            <div class="card-content">
+                <h5>Final Project Presentation</h5>
+                <p>Final Project Presentation with Mr. Johneros Puyo</p>
+                <p>
+                    <strong>SCORE: 97/100</strong><br>
+                    <strong>DATE: December 9, 2026</strong>
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="documentation">
+        <h3>Documentation</h3>
+        <p>Compiled paperworks (PDF, 84 pages)</p>
+        <p><button type="button" class="card-button" data-bs-toggle="modal" data-bs-target="#pdfModal">View document</button></p>
+        <p>Repository: <a href="https://github.com/CharlesYbanez/restaurant-reservation-event-ticketing-system" target="_blank" rel="noopener noreferrer">CharlesYbanez/restaurant-reservation-event-ticketing-system</a></p>
+    </div>
+</section>
 
-</body>
 <footer class="footer">
     <div class="container text-center">
         <p class="mb-0">
@@ -329,6 +330,85 @@
         </p>
     </div>
 </footer>
+
+<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="imageTitle"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+</div>
+
+    <div class="modal fade" id="pdfModal" tabindex="-1" aria-labelledby="pdfTitle" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="pdfTitle">Compiled paperworks</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p><a href="RESTAURANT-MANAGEMENT-SYSTEM-compiled-paperworks.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a> (best on phones)</p>
+                <iframe src="RESTAURANT-MANAGEMENT-SYSTEM-compiled-paperworks.pdf" title="Compiled paperworks" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+<script>
+document.querySelectorAll('.portfolio-card').forEach(card => {
+    const img = card.querySelector('.card-image img');
+    const title = card.querySelector('h5').textContent.trim();
+    const heading = card.closest('section').querySelector('h2').textContent.trim();
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'card-button';
+    button.textContent = 'View';
+    button.setAttribute('aria-label', 'View ' + heading + ' ' + title);
+    card.querySelector('.card-content').appendChild(button);
+
+    // A missing picture shows "Coming soon". Add the file and it works by itself.
+    const missing = () => {
+        img.parentElement.classList.add('is-missing');
+        button.disabled = true;
+    };
+    img.addEventListener('error', missing);
+    if (img.complete && img.naturalWidth === 0) missing();
+
+    button.addEventListener('click', () => {
+        document.getElementById('imageTitle').textContent = heading + ': ' + title;
+        const pages = card.dataset.pages ? card.dataset.pages.split(',') : [img.getAttribute('src')];
+        document.getElementById('modalBody').replaceChildren(...pages.map((src, i) => {
+            const page = document.createElement('img');
+            page.src = src;
+            page.alt = pages.length > 1 ? title + ', page ' + (i + 1) : img.alt;
+            return page;
+        }));
+        bootstrap.Modal.getOrCreateInstance(document.getElementById('imageModal')).show();
+    });
+});
+
+// Close the mobile menu first, then scroll to the section
+const menu = document.getElementById('navbarSupportedContent');
+document.querySelectorAll('.nav-items').forEach(link => {
+    link.addEventListener('click', event => {
+        if (!menu.classList.contains('show')) return;
+        event.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        menu.addEventListener('hidden.bs.collapse', () => target.scrollIntoView(), { once: true });
+        bootstrap.Collapse.getOrCreateInstance(menu).hide();
+    });
+});
+</script>
+
+</body>
+
 
 </html>
 
